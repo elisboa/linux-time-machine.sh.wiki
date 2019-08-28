@@ -1,6 +1,6 @@
-#Welcome to the linux-time-machine.sh wiki!
+# Welcome to the linux-time-machine.sh wiki!
 
-##Read this little FAQ:
+## Read this little FAQ:
 
 ### 1. Why did you create this project?
 
