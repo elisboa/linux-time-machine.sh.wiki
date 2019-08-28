@@ -1,8 +1,8 @@
-Welcome to the linux-time-machine.sh wiki!
+#Welcome to the linux-time-machine.sh wiki!
 
-Read this little FAQ:
+##Read this little FAQ:
 
-1. Why did you create this project?
+### 1. Why did you create this project?
 
 SA: For fun
 
@@ -14,7 +14,7 @@ LA: There are other solutions that work way better than this and I have not the 
 
 ---
 
-2. How does it work?
+### 2. How does it work?
 
 SA: It creates a git branch for every day and then automatically commits changes
 
@@ -32,7 +32,7 @@ LA: First, you have to manually add files, and then they will be automatically v
 
 ---
 ### ## # 
-3. How can I go back in time?
+### 3. How can I go back in time?
 
 SA: this feature wasn't yet implemented
 
