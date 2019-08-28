@@ -20,11 +20,15 @@ SA: It creates a git branch for every day and then automatically commits changes
 
 LA: First, you have to manually add files, and then they will be automatically versioned. The automation is made using cron. When called, the script:
 
+- checks if there is a repository
+
+  * if not, creates it
+
 - checks if there is a branch matching the current day
 
   * if not, creates it
 
-- checks changes on added or removed files
+- checks changes on added or if there are removed files
 
   * if a file is removed from disk, then delete files from git repository
 
@@ -36,4 +40,4 @@ LA: First, you have to manually add files, and then they will be automatically v
 
 SA: this feature wasn't yet implemented
 
-LA: I'm still thinking about which would be a better idea: a web interface or a graphical/cli one. There's another issue too: I want this to be conteiner-friendly, so this decision must match this dependency.
+LA: I'm still thinking about which would be a better idea: a web interface or a graphical/cli one. There's another issue too: I want this to be container-friendly, so this decision must match this dependency.
