@@ -35,7 +35,7 @@ LA: First, you have to manually add files, and then they will be automatically v
   * if a file is changed, commit their changes
 
 ---
-### ## # 
+
 ### 3. How can I go back in time?
 
 SA: this feature wasn't yet implemented
