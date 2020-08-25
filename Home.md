@@ -4,9 +4,9 @@
 
 ### 1. Why did you create this project?
 
-*Short Answer*: For fun
+**Short Answer**: For fun
 
-*Long Answer*: There are other solutions that work way better than this and I have not the intention to compete with them. My main purpose is to practice my knowledge with the following subjects:
+**Long Answer**: There are other solutions that work way better than this and I have not the intention to compete with them. My main purpose is to practice my knowledge with the following subjects:
 
 - shell script (which I get along pretty well)
 
@@ -16,9 +16,9 @@
 
 ### 2. How does it work?
 
-SA: It creates a git branch for every day and then automatically commits changes
+**SA**: It creates a git branch for every day and then automatically commits changes
 
-LA: First, you have to manually add files, and then they will be automatically versioned. The automation is made using cron. When called, the script:
+**LA**: First, you have to manually add files, and then they will be automatically versioned. The automation is made using cron. When called, the script:
 
 - checks if there is a repository
 
@@ -38,6 +38,6 @@ LA: First, you have to manually add files, and then they will be automatically v
 
 ### 3. How can I go back in time?
 
-SA: this feature wasn't yet implemented
+**SA**: this feature wasn't yet implemented
 
-LA: I'm still thinking about which would be a better idea: a web interface or a graphical/cli one. There's another issue too: I want this to be container-friendly, so this decision must match this dependency.
+**LA**: I'm still thinking about which would be a better idea: a web interface or a graphical/cli one. There's another issue too: I want this to be container-friendly, so this decision must match this dependency.
