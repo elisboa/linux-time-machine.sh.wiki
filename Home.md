@@ -4,9 +4,9 @@
 
 ### 1. Why did you create this project?
 
-SA: For fun
+*Short Answer*: For fun
 
-LA: There are other solutions that work way better than this and I have not the intention to compete with them. My main purpose is to practice my knowledge with the following subjects:
+*Long Answer*: There are other solutions that work way better than this and I have not the intention to compete with them. My main purpose is to practice my knowledge with the following subjects:
 
 - shell script (which I get along pretty well)
 
